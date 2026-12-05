@@ -5,6 +5,8 @@ VisualStudioVersion = 17.8.34330.188
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Kitpymes.Core.Repositories", "Kitpymes.Core.Repositories\Kitpymes.Core.Repositories.csproj", "{61EFEADB-7679-416E-B418-1FC8BC1312F4}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Kitpymes.Core.Repositories.Tests", "Kitpymes.Core.Repositories.Tests\Kitpymes.Core.Repositories.Tests.csproj", "{B1C6A0D2-5E7F-4A8B-9C3D-2F1E0A9B8C7D}"
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{93254BD6-6EFE-484E-A8F3-667FC28FF4A0}"
 	ProjectSection(SolutionItems) = preProject
 		docs\LICENSE.txt = docs\LICENSE.txt
@@ -55,6 +57,10 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1C6A0D2-5E7F-4A8B-9C3D-2F1E0A9B8C7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1C6A0D2-5E7F-4A8B-9C3D-2F1E0A9B8C7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1C6A0D2-5E7F-4A8B-9C3D-2F1E0A9B8C7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1C6A0D2-5E7F-4A8B-9C3D-2F1E0A9B8C7D}.Release|Any CPU.Build.0 = Release|Any CPU
 		{61EFEADB-7679-416E-B418-1FC8BC1312F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{61EFEADB-7679-416E-B418-1FC8BC1312F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{61EFEADB-7679-416E-B418-1FC8BC1312F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
